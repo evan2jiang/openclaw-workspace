@@ -202,13 +202,33 @@ WSL ~/audio-projects/vscode-pm-projects.json
 - 协调 paper-analyzer agent 分析相关论文
 - 生成飞书文档，包含理论解释 + 相关论文链接
 
-## 项目
+## 项目 (Agent 列表)
 
+共 **16 个 Agent**，分布在 `~/.openclaw/agents/` 和 `~/.openclaw/workspace/agent-system/agents/`
+
+### 音频领域专家 Agent
+- **bf-expert**: 波束形成专家
+- **aec-expert**: 回声消除专家
+- **vad-expert**: VAD 专家
+- **se-expert**: 语音增强专家
+- **kws-expert**: 关键词唤醒专家
+- **ssl-expert**: 声源定位专家
+
+### 流程/Pipeline Agent
+- **audio-fusion**: 音频融合 Pipeline 协调
+- **health-checker**: 健康检查 Agent
+
+### 通用 Agent
 - **paper-downloader**: 论文下载助手
-- **paper-analyzer**: 论文分析助手 (音频相关) - 已创建skill
+- **paper-analyzer**: 论文分析助手 (音频相关)
 - **daily-reporter**: 每日简报
 - **audio-project-researcher**: 音频开源项目调研
-- **vscode-project-manager**: VSCode项目统一管理 + 每日分析 (新建中)
+- **tech-advisor**: 技术咨询
+- **todo-manager**: 待办事项管理
+
+### 系统级 Agent
+- **main**: 主 Agent（协调者）
+- **opencode**: 代码执行 Agent
 
 ## 音频开源项目管理 (2026-03-24)
 完整的音频研发自动化工作流系统：
