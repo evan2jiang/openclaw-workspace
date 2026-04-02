@@ -1,0 +1,5 @@
+# pending_actions.txt — 心跳引擎待处理动作队列
+# 由 heartbeat-engine.sh 写入，由主 Agent（main）消费
+# 格式: ACTION_TYPE:详情
+# 每条动作处理后由主 Agent 删除或标记完成
+
